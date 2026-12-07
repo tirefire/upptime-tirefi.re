@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 302,
-    "timeDay": 329,
-    "timeWeek": 274,
-    "timeMonth": 294,
+    "timeDay": 261,
+    "timeWeek": 301,
+    "timeMonth": 292,
     "timeYear": 280,
     "dailyMinutesDown": {}
   },
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tirefi.re.ico",
     "slug": "this-is-an-insecure-tirefire",
     "status": "up",
-    "uptime": "87.47%",
+    "uptime": "87.48%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 83,
-    "timeDay": 151,
-    "timeWeek": 127,
+    "timeDay": 152,
+    "timeWeek": 143,
     "timeMonth": 142,
-    "timeYear": 92,
+    "timeYear": 93,
     "dailyMinutesDown": {}
   }
 ]
