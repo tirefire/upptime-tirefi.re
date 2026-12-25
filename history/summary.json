@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 303,
-    "timeDay": 290,
-    "timeWeek": 252,
-    "timeMonth": 282,
+    "timeDay": 218,
+    "timeWeek": 254,
+    "timeMonth": 281,
     "timeYear": 281,
     "dailyMinutesDown": {}
   },
@@ -29,8 +29,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 85,
-    "timeDay": 74,
-    "timeWeek": 122,
+    "timeDay": 80,
+    "timeWeek": 100,
     "timeMonth": 125,
     "timeYear": 96,
     "dailyMinutesDown": {}
