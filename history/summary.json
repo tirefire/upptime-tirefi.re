@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tirefi.re.ico",
     "slug": "this-is-a-tirefire",
     "status": "up",
-    "uptime": "87.59%",
+    "uptime": "87.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 303,
-    "timeDay": 315,
+    "timeDay": 210,
     "timeWeek": 255,
-    "timeMonth": 273,
-    "timeYear": 281,
+    "timeMonth": 269,
+    "timeYear": 282,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 85,
-    "timeDay": 113,
-    "timeWeek": 87,
-    "timeMonth": 121,
+    "timeDay": 67,
+    "timeWeek": 85,
+    "timeMonth": 116,
     "timeYear": 97,
     "dailyMinutesDown": {}
   }
